@@ -1,6 +1,6 @@
 // Cat Cursor by Bitan Paul · https://cat-cursor-xi.vercel.app/
 #include "yarn.h"
-#include "painting.h"
+#include "render/painting.h"
 #include <QPainterPath>
 #include <vector>
 

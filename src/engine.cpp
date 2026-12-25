@@ -1,5 +1,5 @@
 #include "engine.h"
-#include "painting.h"
+#include "render/painting.h"
 #include <QPainterPath>
 #include <QRandomGenerator>
 

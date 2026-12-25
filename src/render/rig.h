@@ -1,5 +1,5 @@
 #pragma once
-#include "pose.h"
+#include "animation/pose.h"
 
 namespace Cat {
 struct Leg {

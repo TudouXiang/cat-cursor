@@ -9,18 +9,29 @@ qt_standard_project_setup(REQUIRES 6.8)
 find_package(X11 REQUIRED COMPONENTS Xi Xext)
 
 qt_add_executable(cat-cursor
-    main.cpp
-    engine.h
-    engine.cpp
-    geometry.h
-    pose.h pose.cpp
-    rig.h rig.cpp
-    surface.h surface.cpp
-    painting.h painting.cpp effects.cpp
-    gesture.h gesture.cpp
-    controller.h controller.cpp
-    yarn.h yarn.cpp
+    src/main.cpp
+    src/engine.cpp
+    src/engine.h
+    src/geometry.h
+    src/yarn.cpp
+    src/yarn.h
+
+    src/animation/controller.cpp
+    src/animation/controller.h
+    src/animation/gesture.cpp
+    src/animation/gesture.h
+    src/animation/pose.cpp
+    src/animation/pose.h
+
+    src/render/effects.cpp
+    src/render/painting.cpp
+    src/render/painting.h
+    src/render/rig.cpp
+    src/render/rig.h
+    src/render/surface.cpp
+    src/render/surface.h
 )
+target_include_directories(cat-cursor PRIVATE src)
 target_link_libraries(cat-cursor PRIVATE
     Qt6::Widgets
     Qt6::Multimedia

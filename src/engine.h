@@ -1,6 +1,6 @@
 #pragma once
 
-#include "controller.h"
+#include "animation/controller.h"
 #include "yarn.h"
 #include <QImage>
 
